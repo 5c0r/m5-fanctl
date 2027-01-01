@@ -1,5 +1,8 @@
 # M5 Fanctl / Curve Studio
 
+> [!WARNING]
+> **Use at your own risk.** Manual fan overrides replace Aurora’s normal fan control while active. An unsuitable curve can cause overheating, thermal throttling, or shutdown. Start with read-only preview, use manual control only on the supported hardware and kernels below, and do not run it alongside another fan controller. If cooling behaves unexpectedly, choose **Return to Auto** and let Aurora take over.
+
 M5 Fanctl includes a Rust/GPUI desktop application, a systemd controller and the foreground terminal tools for the **16-inch MacBook Pro (2026) with M5 Pro, J716s/T6050**, running Aurora Fedora Remix 45. Supported kernels are **7.4.0-aurora27** ([`ec75a78`](https://github.com/aurora-silicon/linux/tree/ec75a78)) and **7.4.0-aurora29** ([`9a13b0f009c1`](https://github.com/aurora-silicon/linux/tree/9a13b0f009c1)). `status`, `curve` and `watch` are read-only. The service and `control` start disarmed. There is no startup override, CPU/GPU tuning or power-profile switching. Other kernels and incomplete topologies can expose monitoring data without being eligible for manual control.
 
 **Default: leave every fan rule on Auto.** In Low Power, Balanced and Performance, this delegates to Aurora and the SMC, not a homemade copy of the plotted curve. An absent configuration creates no file and activates nothing. The stock plot is always a separate reference; edits in Curve Studio are drafts until explicitly applied.
