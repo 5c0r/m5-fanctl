@@ -1,0 +1,21 @@
+[Unit]
+Description=M5 Fan Control system service
+Documentation=file:///usr/share/doc/m5-fanctl/README.md
+
+[Service]
+Type=dbus
+BusName=io.github.m5fanctl.Controller
+ExecStart=/usr/libexec/m5-fanctld
+User=root
+Restart=no
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+RestrictAddressFamilies=AF_UNIX
+TimeoutStopSec=5s
+
+# No [Install] section: the system bus starts the unit on demand.

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=M5 Fan Control
+Comment=Monitor fan speeds and edit fan profiles
+Exec=/usr/bin/m5-fanctl-gui
+Icon=io.github.m5fanctl
+Terminal=false
+Categories=System;Monitor;
+Keywords=fan;cooling;temperature;
